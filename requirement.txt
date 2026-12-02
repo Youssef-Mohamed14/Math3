@@ -1,0 +1,6 @@
+Library 
+- numpy 
+- pandas
+- matplotlib
+- streamlit
+- sympy
