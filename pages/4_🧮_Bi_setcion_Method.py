@@ -129,9 +129,8 @@ a = col1.number_input("First value", step=0.5, format="%.4f")
 b = col2.number_input("Second value", step=0.5, format="%.4f")
 
 col3, col4 = st.columns(2)
-tol = col3.number_input("Tolerance (%)", min_value=0.0, step=0.0001, format="%.4f")
-max_iter = col4.number_input("Max iterations", min_value=1, max_value=200, step=1)
-
+tol = col3.number_input("Tolerance (%)", min_value=0.0005, step=0.0001, format="%.4f")
+max_iter = col4.number_input("Max iterations",value = 5 , min_value=1, max_value=200, step=1)
 
 if st.button("Sovle" , type= 'primary') : 
     st.session_state["Solved"] = True
